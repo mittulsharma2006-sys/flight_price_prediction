@@ -36,6 +36,7 @@ flight-price-prediction/
 │   ├── eda.py                   # exploratory plots
 │   ├── train.py                 # trains + compares models, saves the best
 │   └── predict.py               # load model & predict a single flight price
+├── app.py                       # Streamlit web UI
 ├── requirements.txt
 └── README.md
 ```
@@ -72,9 +73,31 @@ python src/eda.py
 # 4. Train the model
 python src/train.py
 
-# 5. Predict a price interactively
+# 5. Predict a price interactively (CLI)
 python src/predict.py
+
+# 6. Or launch the web UI
+streamlit run app.py
 ```
+
+## 🌐 Web UI (Streamlit)
+
+`app.py` gives you a simple browser-based form: pick an airline, route,
+date, departure hour, stops, etc., and it shows the predicted price
+instantly. Launch it with:
+
+```bash
+streamlit run app.py
+```
+
+It'll open at `http://localhost:8501`. The app loads
+`models/flight_price_model.joblib`, so make sure you've run
+`python src/train.py` at least once first.
+
+**To share it publicly for free:** push this repo to GitHub, then go to
+[share.streamlit.io](https://share.streamlit.io), sign in with GitHub, and
+point it at your repo + `app.py`. You'll get a public URL in a couple of
+minutes — great for putting in a resume or portfolio.
 
 ### Predicting from Python directly
 
@@ -146,4 +169,3 @@ Running `python src/eda.py` generates:
 ## 📄 License
 
 MIT — free to use, modify, and share.
-"# flight_price_prediction" 

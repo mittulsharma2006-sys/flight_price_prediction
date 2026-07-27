@@ -1,5 +1,5 @@
 # ✈️ Flight Price Prediction
-
+🔗 Live demo:https://flightpriceprediction-9pzlrhvfvsywftqjorsjab.streamlit.app/
 A complete, end-to-end machine learning project that predicts flight ticket
 prices based on airline, route, departure time, number of stops, and how
 far in advance the ticket is booked.
